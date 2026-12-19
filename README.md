@@ -456,20 +456,14 @@ Co-author of a research paper published by Springer in
 
 ---
 
-## Training & Achievements
+## Achievements
 
 - **GATE 2026** — Score of 480.
-- **LeetCode** — 300+ submissions.
-- **Open Source** — Two pull requests submitted to Aerospike.
-
-<details>
-<summary><b>Red Hat Academy Training</b></summary>
+- **LeetCode** — [300+ submissions](https://leetcode.com/u/RohitDhamale05/).
+- **Open Source** — Two pull requests submitted to the Aerospike Python Client.
+- **Research** — Co-authored a research paper published by Springer.
 
 
-
-Certificates of Attendance
-
-</details>
 
 ---
 
