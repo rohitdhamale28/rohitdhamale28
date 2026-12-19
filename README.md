@@ -1,3 +1,23 @@
+<h1 align="center">Rohit Dhamale</h1>
+
+<h3 align="center">
+Software Engineering · Data Engineering · AI & Machine Learning
+</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/rohitdhamale/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://leetcode.com/u/RohitDhamale05/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+  <a href="https://www.kaggle.com/rohitdhamale28">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
+  </a>
+</p>
+
+---
+
 ## About Me
 
 I'm a Computer Engineering graduate based in Pune, India,
@@ -333,3 +353,126 @@ VS Code · Git · GitHub · Jupyter Notebook · Kaggle
   Apache Iceberg and Delta Lake.
 
 ---
+<details>
+<summary><b>Additional Technical Knowledge</b></summary>
+
+- **Computer Science** — Data Structures, Algorithms, OOP,
+  Operating Systems, DBMS and SDLC.
+- **Software Testing** — Regression Testing, API Testing,
+  Debugging, Bug Reproduction and Patch Validation.
+- **Data Architecture** — Data Lakehouse, Medallion Architecture,
+  Batch Processing and Distributed Systems.
+- **Red Hat Training** — RHEL, Ansible, Podman and OpenShift.
+- **Currently Exploring** — Kafka, Airflow, DuckDB,
+  Delta Lake and Apache Iceberg.
+
+</details>
+
+---
+
+## Open Source Contributions
+
+### [Aerospike Python Client](https://github.com/aerospike/aerospike-client-python)
+
+While experimenting with cricket data in Aerospike, I discovered
+an inconsistency in how the Python client handled record keys.
+
+I could store and retrieve a record using a Python `bytes` key,
+but couldn't calculate its digest using the same key.
+
+| Contribution | Description |
+|---|---|
+| [Issue #1355](https://github.com/aerospike/aerospike-client-python/issues/1355) | Identified and reproduced inconsistent byte-key validation. |
+| [PR #1359](https://github.com/aerospike/aerospike-client-python/pull/1359) | Submitted a C extension fix, updated Python type hints and added regression tests. |
+| [PR #1365](https://github.com/aerospike/aerospike-client-python/pull/1365) | Corrected batch write API documentation and fixed Python examples. |
+
+**Validation**
+
+- Reproduced three test failures before implementing the fix.
+- All 50 targeted tests passed on Linux and macOS after the fix.
+- Full documentation build completed with zero warnings.
+
+---
+
+## Featured Projects
+
+### 🏏 CricQuery
+
+**Cricket Analytics Platform · In Development**
+
+An analytics platform designed to answer historical, live
+and predictive cricket questions across multiple formats.
+
+- Ball-by-ball data processing using PySpark.
+- Bronze, Silver and Gold data architecture.
+- Player matchups and venue-level analytics.
+- Planned live match updates and predictive modelling.
+
+`Python` `PySpark` `SQL` `DuckDB` `Machine Learning`
+
+### 📊 CricBase
+
+**Cricket Data Engineering Pipeline**
+
+Built a seven-stage PySpark pipeline to transform historical
+cricket records into structured analytical datasets.
+
+| Metric | Coverage |
+|---|---:|
+| Matches | 23,241 |
+| Ball-by-ball records | 11,739,488 |
+| Parquet tables | 7 |
+
+[Explore the dataset on Kaggle](https://www.kaggle.com/datasets/rohitdhamale28/cricbase)
+
+`Python` `PySpark` `Parquet` `ETL`
+
+### 🏨 Hotel Booking Platform
+
+A full-stack web application for managing accommodation
+listings, user accounts and reviews.
+
+- Session-based user authentication.
+- Listing management and ownership validation.
+- Review management and input validation.
+- Image upload integration.
+
+[View Repository](https://github.com/rohitdhamale28/Hotel-Booking)
+
+`Node.js` `Express.js` `MongoDB` `Passport.js` `EJS`
+
+---
+
+## Research & Publications
+
+### Using OCR for the Extraction of Data for Warranty and Receipt Management
+
+Co-author of a research paper published by Springer in
+*ICT for Intelligent Systems*, ICTIS 2025.
+
+[View Publication](https://doi.org/10.1007/978-981-96-8895-1_49)
+
+`OCR` `Document Processing` `Data Extraction`
+
+---
+
+## Training & Achievements
+
+- **GATE 2026** — Score of 480.
+- **LeetCode** — 300+ submissions.
+- **Open Source** — Two pull requests submitted to Aerospike.
+
+<details>
+<summary><b>Red Hat Academy Training</b></summary>
+
+
+
+Certificates of Attendance
+
+</details>
+
+---
+
+<p align="center">
+  <b>Interested in databases, distributed systems, open source and applied machine learning.</b>
+</p>
